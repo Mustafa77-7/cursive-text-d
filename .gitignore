@@ -1,0 +1,7 @@
+.dub/
+dub.selections.json
+*.a
+*.lib
+*.o
+*.obj
+*-test-*

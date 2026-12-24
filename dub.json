@@ -1,0 +1,9 @@
+{
+    "name": "cursive-text",
+    "description": "Convert plain text to Unicode cursive and other letter styles, and back",
+    "authors": ["Abdur Rehman"],
+    "copyright": "Copyright (c) 2026 Abdur Rehman",
+    "license": "MIT",
+    "homepage": "https://getcursivegenerator.com/",
+    "targetType": "library"
+}
